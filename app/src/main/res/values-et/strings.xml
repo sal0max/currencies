@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="desc_toggle_currencies">lülita vääringuid sisse/välja</string>
-    <string name="info_date_latest">Valuutakursid &lt;b>%1$s&lt;/b> seisuga teenusest &lt;b>%2$s&lt;/b></string>
-    <string name="info_date_historical">Varasemad valuutakursid &lt;b>%1$s&lt;/b> seisuga teenusest &lt;b>%2$s&lt;/b></string>
-    <string name="copied_to_clipboard">Kopeerisime &lt;b>%s&lt;/b> lõikelauale</string>
+    <string name="info_date_latest">Valuutakursid &lt;b&gt;%1$s&lt;/b&gt; seisuga teenusest &lt;b&gt;%2$s&lt;/b&gt;</string>
+    <string name="info_date_historical">Varasemad valuutakursid &lt;b&gt;%1$s&lt;/b&gt; seisuga teenusest &lt;b&gt;%2$s&lt;/b&gt;</string>
+    <string name="copied_to_clipboard">Kopeerisime &lt;b&gt;%s&lt;/b&gt; lõikelauale</string>
     <string name="historical_rates_dialog_title">Varasemad valuutakursid</string>
     <string name="historical_rates_dialog_toggle">Kasuta kindla kuupäeva vahetuskursse. Kui lülitad selle eelistuse välja, siis näitame vaid viimaseid kursse.</string>
     <string name="error">Viga: %s</string>
@@ -22,4 +22,5 @@
     <string name="menu_timeline">Vahetuskursside graafik</string>
     <string name="tooltip_filter_starred">Näita vaid lemmikuks märgitud valuutasid.</string>
     <string name="currency_dropdown_api_hint">Midagi on puudu? Erinevad teenusepakkujad näitavad vahetuskursse erinevate valuutade jaoks. Ava seadistused ning vali mõni muu teenusepakkuja! 🤗</string>
+    <string name="info_conversion">%1$s %2$s ≈ %3$s %4$s</string>
 </resources>
