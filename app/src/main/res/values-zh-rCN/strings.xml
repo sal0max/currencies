@@ -22,4 +22,5 @@
     <string name="menu_timeline">查看汇率走势图</string>
     <string name="tooltip_filter_starred">仅显示收藏的货币。</string>
     <string name="currency_dropdown_api_hint">没找到需要的汇率？不同的数据来源提供数量不同的货币汇率。尝试在设置里换换来源！ 🤗</string>
+    <string name="info_conversion">%1$s %2$s ≈ %3$s %4$s</string>
 </resources>
