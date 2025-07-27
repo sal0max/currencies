@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE resources [<!ENTITY nbsp "&#160;">]>
+<!DOCTYPE resources [
+<!ENTITY nbsp "&#160;">
+]>
 <resources>
     <!-- main settings -->
     <string name="category_settings">Configurações Gerais</string>
@@ -11,41 +13,20 @@
     <string name="extendedKeypad_summary">Adicionar dois botões: <b>00</b>&nbsp;e&nbsp;<b>000</b>.</string>
     <string name="category_appearance">Aparência</string>
     <string name="system_default">Padrão do sistema</string>
-    <string name="theme_title">Aspeto</string>
+    <string name="theme_title">Aspecto</string>
     <string name="theme_option_light">Claro</string>
     <string name="theme_option_dark">Escuro</string>
     <string name="pure_black_enabled_title">escuro OLED</string>
     <string name="pure_black_enabled_summary">Usar modo escuro puro no modo escuro</string>
     <!-- languages -->
     <string name="language_title">Idioma do app</string>
-
-
-
-
-
     <string name="language_de">Alemão</string>
     <string name="language_el">Grego</string>
     <string name="language_en">Inglês</string>
     <string name="language_eo">Esperanto</string>
     <string name="language_es">Espanhol</string>
     <string name="language_fr">Francês</string>
-
-
-
-
     <string name="language_it">Italiano</string>
-
-
-
-
-
-
-
-
-
-
-
-
     <!-- api -->
     <string name="category_api">Taxas de câmbio</string>
     <string name="api_title">Fornecedor de serviço</string>
@@ -55,8 +36,6 @@
     <string name="category_about">Sobre esta app</string>
     <string name="disclaimer_title">Renúncia de responsabilidade</string>
     <string name="disclaimer_summary">Embora a aplicação seja cuidadosamente escrita e testada, <b>não há garantias de que os dados que mostra sejam correctos</b>. As taxas de câmbio são fornecidas por um terceiro e esta aplicação não pode fazer qualquer promessa de que os dados são verdadeiros e atualizados.\nAlém disso, as taxas fornecidas - ainda que correctas - podem variar em relação às utilizadas pelo seu banco.\nPor último: os erros acontecem. Nunca confie cegamente em ninguém! Dito isto, fique descansado que eu não teria divulgado esta aplicação se tivesse tido alguma dúvida de que funciona como pretendido.</string>
-
-
     <string name="donate_title">Apoiar o programador</string>
     <string name="donate_summary">Doar via PayPal</string>
     <string name="rate_title">Classifique esta app</string>
