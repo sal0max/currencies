@@ -1,0 +1,5 @@
+- Ana ekranda artık sağ alt köşede güncel döviz kuru gösteriliyor.
+- Norges Bank'ın verilerini kullanırken para birimi simgelerinin yanlış gösterilmesi sorunu düzeltildi.
+- Yeni desteklenen dil: Danca 🇩🇰
+- Çeşitli çevirilerde iyileştirmeler yapıldı. Tüm gönüllülere teşekkürler!
+- Uygulamanın daha sağlıklı çalışması için çeşitli küçük iyileştirmeler yapıldı.

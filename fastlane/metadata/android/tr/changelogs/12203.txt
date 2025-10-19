@@ -1,0 +1,3 @@
+- Çeviriler güncellendi.
+- Kanada Doları artık Kanada Merkez Bankası sağlayıcısıyla da kullanılabilir.
+- Yeni dil: Farsça
