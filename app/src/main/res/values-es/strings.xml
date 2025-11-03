@@ -22,4 +22,5 @@
     <string name="menu_timeline">Historial de tipos de cambio</string>
     <string name="tooltip_filter_starred">Mostrar solo las monedas con estrella.</string>
     <string name="currency_dropdown_api_hint">¿Falta algo? Los distintos proveedores de datos ofrecen monedas diferentes. ¡Ve a la configuración para probar con otra!\u00A0\uD83E\uDD17</string>
+    <string name="info_conversion">%1$s %2$s ≈ %3$s %4$s</string>
 </resources>
