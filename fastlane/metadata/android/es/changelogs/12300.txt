@@ -1,0 +1,5 @@
+- La pantalla principal ahora muestra el tipo de cambio actual en la esquina inferior derecha.
+- Se ha corregido un problema por el que los símbolos de las divisas eran incorrectos al utilizar datos del Norges Bank.
+- Nuevo idioma compatible: danés 🇩🇰
+- Se han mejorado varias traducciones. ¡Gracias a todos los voluntarios!
+- Se han realizado varias pequeñas mejoras para mantener la fiabilidad de la aplicación.

@@ -1,0 +1,3 @@
+- Android 15 aygıtlarda düzen sorunları düzeltildi.
+- Eski Android sürümlerinde gezinme düğmelerinin gizli kalması sorunu düzeltildi.
+- Küçük tasarım iyileştirmeleri yapıldı.

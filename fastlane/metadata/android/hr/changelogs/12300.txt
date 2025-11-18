@@ -1,0 +1,5 @@
+- Glavni zaslon sada prikazuje trenutni tečaj u donjem desnom kutu.
+- Ispravljen problem s prikazom krivih simbola valuta kod podataka s Norges Bank.
+- Novi podržani jezik: Danski 🇩🇰
+- Razna poboljšanja prijevoda. Hvala svim volonterima!
+- Razna sitna poboljšanja kako bi aplikacija ostala pouzdana.

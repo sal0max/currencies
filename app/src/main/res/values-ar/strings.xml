@@ -22,4 +22,5 @@
     <string name="menu_timeline">مخطط سعر الصرف</string>
     <string name="tooltip_filter_starred">إظهار العملات المميزة بنجمة فقط.</string>
     <string name="currency_dropdown_api_hint">شيء مفقود؟ يقدم موفرو البيانات المختلفون عملات مختلفة. انتقل إلى الإعدادات لتجربة مصدر أخر! 🤗</string>
+    <string name="info_conversion">%1$s %2$s ≈ %3$s %4$s</string>
 </resources>

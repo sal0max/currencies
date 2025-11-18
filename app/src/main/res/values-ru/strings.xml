@@ -22,4 +22,5 @@
     <string name="menu_timeline">График обменного курса</string>
     <string name="tooltip_filter_starred">Показывать только избранные валюты.</string>
     <string name="currency_dropdown_api_hint">Чего-то не хватает? Разные поставщики данных предлагают разные валюты. Зайдите в настройки и попробуйте другого! 🤗</string>
+    <string name="info_conversion">%1$s %2$s ≈ %3$s %4$s</string>
 </resources>
