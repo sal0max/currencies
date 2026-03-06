@@ -1,0 +1,5 @@
+- 新增 API：OpenExchangerates
+- 移除 API：Fer.ee - 已不再稳定运行
+- 更新翻译
+- 改进用户界面
+- 底层多项改进
