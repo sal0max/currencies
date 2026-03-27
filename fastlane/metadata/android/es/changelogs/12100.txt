@@ -1,7 +1,7 @@
-- Eliminar Exchangerate.host, ya que la API fue vendida y ahora es comercial.
-- En su lugar, hay un montón de nuevos proveedores de datos.  Nos centraremos más en los proveedores oficiales (es decir, los Bancos Centrales) y trataremos de añadir aún más en el futuro.
-- Nuevo: Banco central canadiense:  Banco de Canadá 
-- Nuevo: Banco central de Noruega:  Banco de Noruega
-- Nuevo: Banco central ruso: Banco Rossii
-- Ahora, hay un enlace en la configuración que te lleva directamente al repositorio del código fuente.
+- Se ha eliminado Exchangerate.host, ya que su API se vendió y ahora es de pago.
+- En su lugar, hay varios proveedores de datos nuevos. Nos centraremos más en los proveedores oficiales (es decir, los bancos centrales) e intentaremos añadir aún más en el futuro.
+- Nuevo: Banco central canadiense: Banco de Canadá
+- Nuevo: Banco central noruego: Norges Bank
+- Nuevo: Banco central ruso: Banco de Rusia
+- Ahora hay un enlace en la configuración que te lleva directamente al repositorio del código fuente.
 - Mejoras generales, como una mejor gestión de errores y traducciones actualizadas.
