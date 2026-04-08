@@ -22,4 +22,5 @@
     <string name="error_invalid_api_key">HTTP 401 – Kontrollera din API-nyckel.</string>
     <string name="error_unsupported_timeline">Tidslinjesdata stöds inte med detta API.</string>
     <string name="currency_dropdown_api_hint">Saknas något? Olika dataleverantörer tillhandahåller olika valutor. Gå till inställningarna och prova en annan! 🤗</string>
+    <string name="info_conversion">%1$s %2$s ≈ %3$s %4$s</string>
 </resources>
