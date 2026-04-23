@@ -17,7 +17,7 @@
     <string name="api_inforEuro_descriptionShort">Umbes 150 valuuta vahetuskursid\nAndmeallikas: Euroopa Komisjon</string>
     <string name="api_inforEuro_descriptionUpdateInterval">Näidatud valuutakursid on eelmise kuu eelviimase päeva turukursid Euroopa Keskpanga järgi või siis vastavalt andmete saadavusele muudest sobilikest allikatest näidatud kuupäeval või selle läheduses.</string>
     <string name="api_inforEuro_hint">Kursid uuenevad korda kuus!</string>
-    <string name="api_norgesBank_descriptionFull">Valuutade vahetuskursid, mis on avaldatud <a href="https://www.norges-bank.no/en/topics/Statistics/exchange_rates/"><b>Norges Banki (Norra Keskpanka)</b></a> lehel.\n<b>Valuutasid: 40.</b></string>
+    <string name="api_norgesBank_descriptionFull">Valuutade vahetuskursid, mis on avaldatud <a href="https://www.norges-bank.no/en/topics/Statistics/exchange_rates/"><b>Norges Banki (Norra Keskpanga)</b></a> lehel.\n<b>Valuutasid: 40.</b></string>
     <string name="api_norgesBank_descriptionShort">Umbes 40 valuuta vahetuskursid\nAndmeallikas: Norra Keskpank (Norges Bank)</string>
     <string name="api_norgesBank_descriptionUpdateInterval">Andmed uuenevad igal äripäeval umbes kell 16:00 Kesk-Euroopa aja järgi.</string>
     <string name="api_norgesBank_hint">Teenus tihtipeale ei toimi (HTTP olekukood 503), mistõttu sel puhul vahetuskursse ei saa uuendada!</string>
