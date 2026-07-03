@@ -1,0 +1,4 @@
+- Åtgärdade fler layoutproblem på Android 15-enheter.
+- Nytt språk som stöds: estniska 🇪🇪
+- Lade till stöd för brittisk engelska för förbättrad visning av siffror.
+- Diverse förbättrade översättningar. Tack till alla volontärer!

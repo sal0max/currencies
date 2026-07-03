@@ -1,0 +1,5 @@
+- Huvuddisplayen visar nu den aktuella konverteringsfrekvensen i det nedre högra hörnet.
+- Åtgärdade ett problem där valutasymbolerna var felaktiga när data från Norges Bank användes.
+- Nytt språk som stöds: danska 🇩🇰
+- Diverse förbättrade översättningar. Tack till alla volontärer!
+- Diverse små förbättringar för att hålla appen tillförlitlig.
