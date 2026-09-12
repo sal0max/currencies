@@ -6,7 +6,7 @@ Currencies är en enkel och intuitiv valutakursomräknare. Den är inte avsedd f
    - InforEuro tillhandahåller EU-kommissions officiella månadsvis räkenskapskurser för euron och över 150 motsvarande omräkningskurser
    - Bank of Canada tillhandahåller 23 valutakurser från den kanadensiska centralbanken
    - Den norska centralbanken "Norges Bank" listar 40 växelkurser
-   - The Russian Central Bank "Bank Rossii" gives probably the most reliable data of exchange rates to Russian Ruble. Some 44 exchange rates are listed
+   - Ryska centralbanken ”Bank Rossii” tillhandahåller troligen de mest tillförlitliga uppgifterna om växelkurser till ryska rubel. Omkring 44 växelkurser listas
 - Användargränssnittet är enkelt, och följer Material 3-design.
 - Valutakurshistorik: Se grafen för det senaste året, för att se hur valutakurserna har utvecklats.
 - Historiska kurser: Du kan ta fram kurser från tidigare datum.
