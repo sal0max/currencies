@@ -24,6 +24,4 @@
     <string name="api_openExchangeRates_descriptionShort">حدود 160 نرخ ارز\nمنبع: ترکیبی از چندین ارائه دهنده قابل اعتماد.</string>
     <string name="api_openExchangeRates_descriptionUpdateInterval">به روز رسانی ساعتی.</string>
     <string name="api_openExchangeRates_hint">برای استفاده از این منبع، باید کلید API شخصی خود را ایجاد کنید!</string>
-    <string name="api_inforEuro_descriptionFull"></string>
-    <string name="api_ferEe_descriptionShort" translatable="false"></string>
 </resources>

@@ -1,29 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="api_exchangerateHost_descriptionFull"><a href="https://exchangerate.host/"><b>Exchangerate.host</b></a> fontas la valutajn kurzoj el diversaj financaj datumprovizantoj kaj bankoj, inkluzive de la Eŭropa Centra Banko. Ĉiuj kurzoj-datumoj estas liveritaj en mezpunkto-datumoj. Mezpunktaj kurzoj estas determinitaj kalkulante la mezan kurzon de Bid and Ask.\n<b>Proksime 160 valutoj estas inkluzivitaj.</b></string>
-    <string name="api_bankRossii_descriptionFull"></string>
-    <string name="api_norgesBank_descriptionUpdateInterval"></string>
-    <string name="api_norgesBank_descriptionShort"></string>
-    <string name="api_frankfurterApp_descriptionFull"></string>
-    <string name="api_bankRossii_descriptionShort"></string>
-    <string name="api_openExchangeRates_descriptionShort"></string>
-    <string name="api_inforEuro_hint"></string>
-    <string name="api_exchangerateHost_descriptionUpdateInterval"></string>
-    <string name="api_norgesBank_descriptionFull"></string>
-    <string name="api_ferEe_descriptionShort" translatable="false"></string>
-    <string name="api_bankOfCanada_descriptionShort"></string>
-    <string name="api_openExchangeRates_descriptionUpdateInterval"></string>
-    <string name="api_inforEuro_descriptionShort"></string>
-    <string name="api_frankfurterApp_descriptionShort"></string>
-    <string name="api_inforEuro_descriptionFull"></string>
-    <string name="api_openExchangeRates_hint"></string>
-    <string name="api_norgesBank_hint"></string>
-    <string name="api_ferEe_descriptionUpdateInterval"></string>
-    <string name="api_openExchangeRates_descriptionFull"></string>
-    <string name="api_ferEe_descriptionFull"></string>
-    <string name="api_bankOfCanada_descriptionUpdateInterval"></string>
-    <string name="api_frankfurterApp_descriptionUpdateInterval"></string>
-    <string name="api_bankRossii_descriptionUpdateInterval"></string>
-    <string name="api_bankOfCanada_descriptionFull"></string>
-    <string name="api_inforEuro_descriptionUpdateInterval"></string>
 </resources>

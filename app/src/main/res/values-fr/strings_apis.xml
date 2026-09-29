@@ -25,5 +25,4 @@
     <string name="api_openExchangeRates_descriptionShort">À peu près 160 taux de change\nSource : Combinaision de plusieurs fournisseurs fiables.</string>
     <string name="api_openExchangeRates_descriptionUpdateInterval">Actualisation toutes les heures.</string>
     <string name="api_openExchangeRates_hint">Pour utiliser cette source, vous devez créer votre propre clé API !</string>
-    <string name="api_ferEe_descriptionShort" translatable="false"></string>
 </resources>

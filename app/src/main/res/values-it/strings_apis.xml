@@ -25,5 +25,4 @@
     <string name="api_openExchangeRates_descriptionShort">Circa 160 tassi di cambio\nFonte: Combinazione di più fornitori affidabili.</string>
     <string name="api_openExchangeRates_descriptionUpdateInterval">Aggiornamenti orari.</string>
     <string name="api_openExchangeRates_hint">Per utilizzare questa fonte, è necessario creare una chiave API personale!</string>
-    <string name="api_ferEe_descriptionShort" translatable="false"></string>
 </resources>

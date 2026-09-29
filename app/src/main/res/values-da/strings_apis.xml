@@ -7,23 +7,4 @@
     <string name="api_ferEe_descriptionUpdateInterval">Valutakurserne opdateres hver arbejdsdag.</string>
     <string name="api_frankfurterApp_descriptionShort">Omkring 30 valutakurser\nKilde: Den Europæiske Centralbank</string>
     <string name="api_frankfurterApp_descriptionUpdateInterval">Dataene bliver opdateret omkring 16:00 CET hver arbejdsdag.</string>
-    <string name="api_bankRossii_descriptionFull"></string>
-    <string name="api_norgesBank_descriptionUpdateInterval"></string>
-    <string name="api_norgesBank_descriptionShort"></string>
-    <string name="api_frankfurterApp_descriptionFull"></string>
-    <string name="api_openExchangeRates_descriptionShort"></string>
-    <string name="api_inforEuro_hint"></string>
-    <string name="api_norgesBank_descriptionFull"></string>
-    <string name="api_ferEe_descriptionShort" translatable="false"></string>
-    <string name="api_bankOfCanada_descriptionShort"></string>
-    <string name="api_openExchangeRates_descriptionUpdateInterval"></string>
-    <string name="api_exchangerateHost_descriptionFull"></string>
-    <string name="api_inforEuro_descriptionShort"></string>
-    <string name="api_inforEuro_descriptionFull"></string>
-    <string name="api_openExchangeRates_hint"></string>
-    <string name="api_norgesBank_hint"></string>
-    <string name="api_openExchangeRates_descriptionFull"></string>
-    <string name="api_ferEe_descriptionFull"></string>
-    <string name="api_bankOfCanada_descriptionFull"></string>
-    <string name="api_inforEuro_descriptionUpdateInterval"></string>
 </resources>

@@ -25,5 +25,4 @@
     <string name="api_openExchangeRates_descriptionShort">约 160 种汇率\n来源：多家可靠提供者的组合。</string>
     <string name="api_openExchangeRates_descriptionUpdateInterval">每小时更新。</string>
     <string name="api_openExchangeRates_hint">要使用此源，您必须创建您的个人 API 密钥！</string>
-    <string name="api_ferEe_descriptionShort" translatable="false"></string>
 </resources>

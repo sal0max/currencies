@@ -25,5 +25,4 @@
     <string name="api_openExchangeRates_descriptionShort">Unos 160 tipos de cambio\nFuente: Combinación de múltiples proveedores fiables.</string>
     <string name="api_openExchangeRates_descriptionUpdateInterval">Actualizaciones cada hora.</string>
     <string name="api_openExchangeRates_hint">Para utilizar esta Fuente, ¡tiene que crear su Clave API personal!</string>
-    <string name="api_ferEe_descriptionShort" translatable="false"></string>
 </resources>

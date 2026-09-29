@@ -25,5 +25,4 @@
     <string name="api_openExchangeRates_descriptionShort">Около 160 обменных курсов\nИсточник: Комбинация нескольких надежных поставщиков.</string>
     <string name="api_openExchangeRates_descriptionUpdateInterval">Ежечасные обновления.</string>
     <string name="api_openExchangeRates_hint">Чтобы использовать этот источник, вам необходимо создать свой личный ключ API!</string>
-    <string name="api_ferEe_descriptionShort" translatable="false"></string>
 </resources>

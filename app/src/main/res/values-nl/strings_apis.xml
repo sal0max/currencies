@@ -25,5 +25,4 @@
     <string name="api_openExchangeRates_descriptionShort">Ongeveer 160 wisselkoersen\nBron: Combinatie van meerdere betrouwbare aanbieders.</string>
     <string name="api_openExchangeRates_descriptionUpdateInterval">Elk uur updates.</string>
     <string name="api_openExchangeRates_hint">Om deze bron te gebruiken moet u een persoonlijke API sleutel aanmaken!</string>
-    <string name="api_ferEe_descriptionShort" translatable="false"></string>
 </resources>
