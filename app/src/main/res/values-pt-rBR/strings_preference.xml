@@ -2,7 +2,7 @@
 <!DOCTYPE resources [
 <!ENTITY nbsp "&#160;">
 ]>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- main settings -->
     <string name="category_settings">Configurações Gerais</string>
     <string name="fee_title">Taxa de transação estrangeira</string>
@@ -42,4 +42,50 @@
     <string name="rate_summary">Se desejar, pode ajudar outros a descobrir Currencies. Clique aqui para avaliar a aplicação no Google Play.</string>
     <string name="category_versioninfo">Informação da versão</string>
     <string name="title_changelog">Registro de alterações</string>
+    <string name="extendedKeypad_key" translatable="false"></string>
+    <string name="version_key" translatable="false"></string>
+    <string name="language_fa"></string>
+    <string name="language_hu"></string>
+    <string name="language_ar"></string>
+    <string name="language_ru"></string>
+    <string name="language_cs"></string>
+    <string name="key_refreshPeriod" translatable="false"></string>
+    <string name="api_key" translatable="false"></string>
+    <string name="pure_black_key" translatable="false"></string>
+    <string name="language_pl"></string>
+    <string name="language_iw"></string>
+    <string name="language_et"></string>
+    <string name="language_in"></string>
+    <string name="language_tr"></string>
+    <string name="api_open_exchangerates_id_key" translatable="false"></string>
+    <string name="donate_key" translatable="false"></string>
+    <string name="language_bg"></string>
+    <string name="language_zh_CN"></string>
+    <string name="language_key" translatable="false"></string>
+    <string name="language_is"></string>
+    <string name="sourcecode_title"></string>
+    <string name="language_uk"></string>
+    <string name="language_ca"></string>
+    <string name="theme_key" translatable="false"></string>
+    <string name="language_sv"></string>
+    <string name="changelog_key" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_message"></string>
+    <string name="language_nb"></string>
+    <string name="language_da"></string>
+    <string name="language_zh_TW"></string>
+    <string name="version_summary" translatable="false" tools:ignore="PluralsCandidate"></string>
+    <string name="fee_key" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_missing"></string>
+    <string name="language_pt_BR"></string>
+    <string name="rate_key" translatable="false"></string>
+    <string name="previewConversion_key" translatable="false"></string>
+    <string name="language_nl"></string>
+    <string name="language_vi"></string>
+    <string name="sourcecode_key" translatable="false"></string>
+    <string name="key_apiProvider" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_title"></string>
+    <string name="language_bn"></string>
+    <string name="sourcecode_summary"></string>
+    <string name="language_en_GB"></string>
+    <string name="language_hr"></string>
 </resources>
