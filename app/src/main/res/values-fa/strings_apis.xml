@@ -13,7 +13,6 @@
     <string name="api_frankfurterApp_descriptionFull"><a href="https://www.frankfurter.app/"><b>Frankfurter.app</b></a> نرخ‌های مبادله مرجع (forex) منتشر شده توسط بانک مرکزی اروپا را دنبال می‌کند.\n<b>حدود 30 ارز گنجانده شده است.</b></string>
     <string name="api_frankfurterApp_descriptionShort">حدود 30 نرخ ارز\nمنبع: بانک مرکزی اروپا</string>
     <string name="api_frankfurterApp_descriptionUpdateInterval">داده ها در حدود ساعت 16:00 CET هر روز کاری به روز می شوند.</string>
-
     <string name="api_inforEuro_descriptionShort">حدود 150 نرخ ارز\nمنبع: کمیسیون اروپا</string>
     <string name="api_inforEuro_descriptionUpdateInterval">نرخ‌های نشان‌داده‌شده، نرخ‌های بازار برای دومین تا آخرین روز ماه قبل است که توسط بانک مرکزی اروپا نقل‌شده است یا بسته به در دسترس بودن، توسط هیئت‌های نمایندگی یا سایر منابع مناسب نزدیک به آن تاریخ ارائه شده است.</string>
     <string name="api_inforEuro_hint">نرخ ها فقط یک بار در ماه به روز می شوند!</string>
@@ -25,4 +24,5 @@
     <string name="api_openExchangeRates_descriptionShort">حدود 160 نرخ ارز\nمنبع: ترکیبی از چندین ارائه دهنده قابل اعتماد.</string>
     <string name="api_openExchangeRates_descriptionUpdateInterval">به روز رسانی ساعتی.</string>
     <string name="api_openExchangeRates_hint">برای استفاده از این منبع، باید کلید API شخصی خود را ایجاد کنید!</string>
+    <string name="api_inforEuro_descriptionFull"></string>
 </resources>
