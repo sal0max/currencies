@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="desc_toggle_currencies">przełącz waluty</string>
-    <string name="info_date_latest">Kursy na dzień <b>%1$s</b> dostarczone przez <b>%2$s</b></string>
-    <string name="info_date_historical">Kursy historyczne na dzień <b>%1$s</b> dostarczone przez <b>%2$s</b></string>
+    <string name="info_date_latest">Kursy na dzień &lt;b&gt;%1$s&lt;/b&gt; dostarczone przez &lt;b&gt;%2$s&lt;/b&gt;</string>
+    <string name="info_date_historical">Kursy historyczne na dzień &lt;b&gt;%1$s&lt;/b&gt; dostarczone przez &lt;b&gt;%2$s&lt;/b&gt;</string>
     <string name="copied_to_clipboard">Skopiowano &lt;b&gt;%s&lt;/b&gt; do schowka</string>
     <string name="historical_rates_dialog_title">Kursy historyczne</string>
     <string name="historical_rates_dialog_toggle">Użyj kursów wymiany z określonego okresu. Wyłącz, aby zawsze używać najnowszych dane.</string>
@@ -19,4 +19,12 @@
     <string name="menu_timeline">Wykres kursów wymiany</string>
     <string name="tooltip_filter_starred">Pokaż tylko polubione waluty.</string>
     <string name="currency_dropdown_api_hint">Czegoś brakuje? Różni dostawcy danych oferują różne waluty. Przejdź do ustawień, aby wypróbować innego dostawcę! 🤗</string>
+    <string name="error_no_api_key"></string>
+    <string name="title_preferences" translatable="false"></string>
+    <string name="menu_historical_rates" translatable="false"></string>
+    <string name="info_conversion"></string>
+    <string name="error_invalid_api_key"></string>
+    <string name="app_name_alt" translatable="false" tools:keep="@string/app_name_alt"></string>
+    <string name="error_unsupported_timeline"></string>
+    <string name="app_name" translatable="false"></string>
 </resources>
