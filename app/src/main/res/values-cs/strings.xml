@@ -21,7 +21,7 @@
     <string name="menu_refresh">Obnovit kurzy</string>
     <string name="menu_timeline">Tabulka kurzů</string>
     <string name="tooltip_filter_starred">Zobrazit pouze oblíbené měny.</string>
-    <string name="currency_dropdown_api_hint">Chybí tu něco? Různí poskytovatelé dat poskytují různé měny. Zajděte do nastavení a vyzkoušejte jiného!\u00A0\uD83E\uDD17</string>
+    <string name="currency_dropdown_api_hint">Chybí tu něco? Různí poskytovatelé dat poskytují různé měny. Zajděte do nastavení a vyzkoušejte jiného! 🤗</string>
     <string name="title_preferences" translatable="false"></string>
     <string name="menu_historical_rates" translatable="false"></string>
     <string name="info_conversion"></string>
