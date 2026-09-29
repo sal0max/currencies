@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="desc_toggle_currencies">chuyển đơn vị tiền tệ</string>
     <string name="info_date_latest">Tỷ giá vào &lt;b&gt;%1$s&lt;/b&gt;, được cung cấp bởi &lt;b&gt;%2$s&lt;/b&gt;</string>
     <string name="info_date_historical">Tỷ giá trong quá khứ vào &lt;b&gt;%1$s&lt;/b&gt;, được cung cấp bởi &lt;b&gt;%2$s&lt;/b&gt;</string>
@@ -22,4 +22,9 @@
     <string name="menu_timeline">Biểu đồ tỷ giá hối đoái</string>
     <string name="tooltip_filter_starred">Chỉ hiện đơn vị tiền tệ nào được gắn sao.</string>
     <string name="currency_dropdown_api_hint">Có thứ gì bị thiếu à? Những nhà cung cấp dữ liệu khác nhau sẽ có các tiền tệ khác nhau. Hãy đến cài đặt để thử nhà cung cấp khác! 🤗</string>
+    <string name="title_preferences" translatable="false"></string>
+    <string name="menu_historical_rates" translatable="false"></string>
+    <string name="info_conversion"></string>
+    <string name="app_name_alt" translatable="false" tools:keep="@string/app_name_alt"></string>
+    <string name="app_name" translatable="false"></string>
 </resources>
