@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE resources [<!ENTITY nbsp "&#160;">]>
-<resources>
+<!DOCTYPE resources [
+<!ENTITY nbsp "&#160;">
+]>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- main settings -->
     <string name="category_settings">一般設定</string>
     <string name="fee_title">外匯手續費</string>
@@ -67,4 +69,23 @@
     <string name="rate_summary">如果您喜歡的話，您可以幫忙其他人發現 Currencies。按這裡在 Google Play 為這個應用程式評分。</string>
     <string name="category_versioninfo">版本資訊</string>
     <string name="title_changelog">更新日誌</string>
+    <string name="extendedKeypad_key" translatable="false"></string>
+    <string name="version_key" translatable="false"></string>
+    <string name="key_refreshPeriod" translatable="false"></string>
+    <string name="api_key" translatable="false"></string>
+    <string name="pure_black_key" translatable="false"></string>
+    <string name="language_et"></string>
+    <string name="api_open_exchangerates_id_key" translatable="false"></string>
+    <string name="donate_key" translatable="false"></string>
+    <string name="language_key" translatable="false"></string>
+    <string name="theme_key" translatable="false"></string>
+    <string name="changelog_key" translatable="false"></string>
+    <string name="language_da"></string>
+    <string name="version_summary" translatable="false" tools:ignore="PluralsCandidate"></string>
+    <string name="fee_key" translatable="false"></string>
+    <string name="rate_key" translatable="false"></string>
+    <string name="previewConversion_key" translatable="false"></string>
+    <string name="sourcecode_key" translatable="false"></string>
+    <string name="key_apiProvider" translatable="false"></string>
+    <string name="language_en_GB"></string>
 </resources>
