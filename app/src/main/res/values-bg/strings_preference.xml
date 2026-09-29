@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE resources [<!ENTITY nbsp "&#160;">]>
-<resources>
+<!DOCTYPE resources [
+<!ENTITY nbsp "&#160;">
+]>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- main settings -->
     <string name="category_settings">Общи настройки</string>
     <string name="fee_title">Чужда такса за транзакцията</string>
@@ -18,34 +20,7 @@
     <string name="pure_black_enabled_summary">Използвай чисто черно в тъмен режим</string>
     <!-- languages -->
     <string name="language_title">Език на приложението</string>
-
-
-
-
-
-
-
-
     <string name="language_eo">Есперанто</string>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
     <!-- api -->
     <string name="category_api">Обмени курсове</string>
     <string name="api_title">Източник на данни</string>
@@ -55,12 +30,62 @@
     <string name="category_about">Относно това приложение</string>
     <string name="disclaimer_title">Опровержение</string>
     <string name="disclaimer_summary">Въпреки че приложението е щателно написано и тествано, <b>няма гаранция, че данните, които показва, са верни</b>. Обменните курсове се предоставят от трета страна и приложението не може да гарантира, че данните са верни и актуални.\nОсвен това дори и верните длкурсове може да варират спрямо ползваните от банката Ви.\nОсвен това: Случват се грешки. Никога никому не вярвайте сляпо. Въпреки това Ви уверявам, че ако имах някакви съмнения в начинан на работа на приложението не бих го публикувал.</string>
-
-
     <string name="donate_title">Помогни на разработчиците</string>
     <string name="donate_summary">Дари чрез PayPal</string>
     <string name="rate_title">Оцени това приложение</string>
     <string name="rate_summary">Ако искаш, можеш да помогнеш на другите да открият Currencies. Натисни тук да оцениш приложението в Google Play.</string>
-
-
+    <string name="extendedKeypad_key" translatable="false"></string>
+    <string name="version_key" translatable="false"></string>
+    <string name="language_fa"></string>
+    <string name="language_hu"></string>
+    <string name="language_ar"></string>
+    <string name="language_ru"></string>
+    <string name="language_cs"></string>
+    <string name="key_refreshPeriod" translatable="false"></string>
+    <string name="language_it"></string>
+    <string name="api_key" translatable="false"></string>
+    <string name="pure_black_key" translatable="false"></string>
+    <string name="language_pl"></string>
+    <string name="language_iw"></string>
+    <string name="language_et"></string>
+    <string name="language_in"></string>
+    <string name="language_tr"></string>
+    <string name="api_open_exchangerates_id_key" translatable="false"></string>
+    <string name="donate_key" translatable="false"></string>
+    <string name="language_bg"></string>
+    <string name="language_zh_CN"></string>
+    <string name="language_key" translatable="false"></string>
+    <string name="language_is"></string>
+    <string name="sourcecode_title"></string>
+    <string name="language_uk"></string>
+    <string name="language_ca"></string>
+    <string name="theme_key" translatable="false"></string>
+    <string name="language_sv"></string>
+    <string name="changelog_key" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_message"></string>
+    <string name="language_es"></string>
+    <string name="language_nb"></string>
+    <string name="language_da"></string>
+    <string name="language_el"></string>
+    <string name="language_zh_TW"></string>
+    <string name="language_de"></string>
+    <string name="category_versioninfo"></string>
+    <string name="version_summary" translatable="false" tools:ignore="PluralsCandidate"></string>
+    <string name="language_en"></string>
+    <string name="fee_key" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_missing"></string>
+    <string name="language_pt_BR"></string>
+    <string name="rate_key" translatable="false"></string>
+    <string name="previewConversion_key" translatable="false"></string>
+    <string name="language_nl"></string>
+    <string name="language_vi"></string>
+    <string name="sourcecode_key" translatable="false"></string>
+    <string name="key_apiProvider" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_title"></string>
+    <string name="language_bn"></string>
+    <string name="sourcecode_summary"></string>
+    <string name="title_changelog"></string>
+    <string name="language_en_GB"></string>
+    <string name="language_fr"></string>
+    <string name="language_hr"></string>
 </resources>
