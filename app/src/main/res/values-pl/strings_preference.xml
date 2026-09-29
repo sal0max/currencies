@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE resources [<!ENTITY nbsp "&#160;">]>
-<resources>
+<!DOCTYPE resources [
+<!ENTITY nbsp "&#160;">
+]>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- main settings -->
     <string name="category_settings">Ustawienia ogólne</string>
     <string name="fee_title">Opłata za transakcję zagraniczną</string>
@@ -57,11 +59,33 @@
     <string name="disclaimer_title">Ostrzeżenie</string>
     <string name="disclaimer_summary">Mimo tego że aplikacja jest poddawana ścisłym testom, <b>nie możemy zagwarantować że podane dane mogą być zgodne z prawdą.</b> Kursy walut są podawane przez zewnętrznego dostawcę usługi, a ta nie jest w stanie zagwarantować aktualności tych danych.\nDodatkowo, podane kursy - nawet jeżeli prawidłowe, mogą się różnić od tych stosowanych przez Twój bank.\nNa sam koniec: błędy się zdarzają. Nigdy nie ufaj nikomu bezgranicznie. Mówiąc to, mam na myśli że nie wydałbym tej aplikacji gdybym miał złe przeczucie co do jej poprawnego działania.</string>
     <string name="sourcecode_title">Kod źródłowy</string>
-
     <string name="donate_title">Wesprzyj dewelopera</string>
     <string name="donate_summary">Wesprzyj za pomocą PayPala</string>
     <string name="rate_title">Oceń tę aplikację</string>
     <string name="rate_summary">Jeśli chcesz, możesz pomóc innym w odkrywaniu aplikacji Currencies. Kliknij tutaj, aby ocenić aplikację w Google Play.</string>
     <string name="category_versioninfo">Informacje o werski</string>
     <string name="title_changelog">Dziennik zmian</string>
+    <string name="extendedKeypad_key" translatable="false"></string>
+    <string name="version_key" translatable="false"></string>
+    <string name="language_fa"></string>
+    <string name="key_refreshPeriod" translatable="false"></string>
+    <string name="api_key" translatable="false"></string>
+    <string name="pure_black_key" translatable="false"></string>
+    <string name="language_et"></string>
+    <string name="api_open_exchangerates_id_key" translatable="false"></string>
+    <string name="donate_key" translatable="false"></string>
+    <string name="language_key" translatable="false"></string>
+    <string name="theme_key" translatable="false"></string>
+    <string name="changelog_key" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_message"></string>
+    <string name="version_summary" translatable="false" tools:ignore="PluralsCandidate"></string>
+    <string name="fee_key" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_missing"></string>
+    <string name="rate_key" translatable="false"></string>
+    <string name="previewConversion_key" translatable="false"></string>
+    <string name="sourcecode_key" translatable="false"></string>
+    <string name="key_apiProvider" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_title"></string>
+    <string name="sourcecode_summary"></string>
+    <string name="language_en_GB"></string>
 </resources>
