@@ -13,7 +13,7 @@
     <string name="error_no_data">Impossible de se connecter au serveur.</string>
     <string name="error_empty_response">Le serveur ne dispose d\'aucune donnée pour cette requête.</string>
     <string name="error_api_error">Il y a eu une erreur d\'API. Veuillez réessayer plus tard.</string>
-    <string name="error_try_another_api">Cependant, il existe d\'autres fournisseurs de données parmi lesquels vous pouvez choisir dans les paramètres. Essayez-le !</string>
+    <string name="error_try_another_api">Cependant, il existe d\'autres fournisseurs de données parmi lesquels vous pouvez choisir dans les paramètres. Essayez-le !</string>
     <string name="error_no_api_key">Une clé API valide doit être définie pour pouvoir utiliser cette source.</string>
     <string name="error_invalid_api_key">HTTP 401 – Veuillez vérifier votre clé API.</string>
     <string name="error_unsupported_timeline">Les données de chronologie ne sont pas prises en charge avec cette API.</string>
