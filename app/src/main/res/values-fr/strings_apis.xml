@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="api_bankOfCanada_descriptionFull">Taux de change moyens quotidiens de la <a href="https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"><b>Banque du Canada</b></a>.\n<b>Environ 23 devises sont incluses.</b></string>
+    <string name="api_bankOfCanada_descriptionFull">Taux de change moyens quotidiens de la <a href="https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"><b>Banque du Canada</b></a>.\n<b>Environ 23 devises sont incluses.</b></string>
     <string name="api_bankOfCanada_descriptionShort">À peu près 23 taux de change\nSource : Banque centrale du Canada</string>
     <string name="api_bankOfCanada_descriptionUpdateInterval">Les tarifs sont publiés une fois par jour ouvrable avant 16h30 HE</string>
     <string name="api_bankRossii_descriptionFull">Taux de change, tels que fournis par la banque centrale russe <a href="https://cbr.ru/eng/currency_base/daily/"><b>Bank Rossii</b></a>. Avec les sanctions actuelles, cette source fournit probablement les données les plus fiables sur les taux de change du rouble russe.\n<b>La Banque Rossii répertorie quelque 44 taux de change.</b></string>
@@ -25,4 +25,5 @@
     <string name="api_openExchangeRates_descriptionShort">À peu près 160 taux de change\nSource : Combinaision de plusieurs fournisseurs fiables.</string>
     <string name="api_openExchangeRates_descriptionUpdateInterval">Actualisation toutes les heures.</string>
     <string name="api_openExchangeRates_hint">Pour utiliser cette source, vous devez créer votre propre clé API !</string>
+    <string name="api_ferEe_descriptionShort" translatable="false"></string>
 </resources>
