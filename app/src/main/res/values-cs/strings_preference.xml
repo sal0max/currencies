@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE resources [<!ENTITY nbsp "&#160;">]>
-<resources>
+<!DOCTYPE resources [
+<!ENTITY nbsp "&#160;">
+]>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- main settings -->
     <string name="category_settings">Obecná nastavení</string>
     <string name="fee_title">Neznámý poplatek za převod</string>
@@ -70,4 +72,20 @@
     <string name="rate_summary">Pokud chcete, můžete ostatním pomoci objevit Currencies. Klepněte sem a ohodnoťte aplikaci v Google Play.</string>
     <string name="category_versioninfo">Info o verzi</string>
     <string name="title_changelog">Seznam změn</string>
+    <string name="extendedKeypad_key" translatable="false"></string>
+    <string name="version_key" translatable="false"></string>
+    <string name="key_refreshPeriod" translatable="false"></string>
+    <string name="api_key" translatable="false"></string>
+    <string name="pure_black_key" translatable="false"></string>
+    <string name="api_open_exchangerates_id_key" translatable="false"></string>
+    <string name="donate_key" translatable="false"></string>
+    <string name="language_key" translatable="false"></string>
+    <string name="theme_key" translatable="false"></string>
+    <string name="changelog_key" translatable="false"></string>
+    <string name="version_summary" translatable="false" tools:ignore="PluralsCandidate"></string>
+    <string name="fee_key" translatable="false"></string>
+    <string name="rate_key" translatable="false"></string>
+    <string name="previewConversion_key" translatable="false"></string>
+    <string name="sourcecode_key" translatable="false"></string>
+    <string name="key_apiProvider" translatable="false"></string>
 </resources>
