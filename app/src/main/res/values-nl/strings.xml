@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="desc_toggle_currencies">wissel valuta\'s</string>
     <string name="info_date_latest">Tarieven vanaf &lt;b&gt;%1$s&lt;/b&gt; per &lt;b&gt;%2$s&lt;/b&gt;</string>
     <string name="info_date_historical">Historische koersen van &lt;b&gt;%1$s&lt;/b&gt; door &lt;b&gt;%2$s&lt;/b&gt;</string>
@@ -23,4 +23,8 @@
     <string name="tooltip_filter_starred">Toon alleen favoriete valuta\'s.</string>
     <string name="currency_dropdown_api_hint">Ontbreekt er iets? Verschillende dataproviders bieden verschillende valuta\'s aan. Ga naar de instellingen om een andere te proberen! 🤗</string>
     <string name="info_conversion">%1$s %2$s ≈ %3$s %4$s</string>
+    <string name="title_preferences" translatable="false"></string>
+    <string name="menu_historical_rates" translatable="false"></string>
+    <string name="app_name_alt" translatable="false" tools:keep="@string/app_name_alt"></string>
+    <string name="app_name" translatable="false"></string>
 </resources>
