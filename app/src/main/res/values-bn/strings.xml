@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="desc_toggle_currencies">মুদ্রা toggle</string>
     <string name="info_date_latest">&lt;b&gt;%1$s&lt;/b&gt; এ বিনিময় হার &lt;b&gt;%2$s&lt;/b&gt; দ্বারা</string>
-    <string name="info_date_historical">ঐতিহাসক মূল্য &lt;b>%1$s&lt;/b> এর &lt;b>%2$s&lt;/b> দ্বারা</string>
+    <string name="info_date_historical">ঐতিহাসক মূল্য &lt;b&gt;%1$s&lt;/b&gt; এর &lt;b&gt;%2$s&lt;/b&gt; দ্বারা</string>
     <string name="copied_to_clipboard">&lt;b&gt;%s&lt;/b&gt; ক্লিপবোর্ডে অনুলিপিত</string>
     <string name="historical_rates_dialog_title">ঐতিহাসক মূল্য</string>
     <string name="historical_rates_dialog_toggle">একটি নির্দিষ্ট তারিখের বিনিময় হার ব্যবহার করুন। অক্ষম করুন, সর্বদা সাম্প্রতিকতমগুলি নিতে।</string>
@@ -22,4 +22,9 @@
     <string name="menu_timeline">বিনিময় হার চার্ট</string>
     <string name="tooltip_filter_starred">শুধুমাত্র তারকাচিহ্নিত মুদ্রা দেখান।</string>
     <string name="currency_dropdown_api_hint">কোনকিছু পাওয়া যাচ্ছে না? ভিন্ন তথ্য সরবরাহকারী ভিন্ন ভিন্ন অর্থ দেখায়। পছন্দসমূহে গিয়ে আরেকটা চেষ্টা করে দেখো! 🤗</string>
+    <string name="title_preferences" translatable="false"></string>
+    <string name="menu_historical_rates" translatable="false"></string>
+    <string name="info_conversion"></string>
+    <string name="app_name_alt" translatable="false" tools:keep="@string/app_name_alt"></string>
+    <string name="app_name" translatable="false"></string>
 </resources>
