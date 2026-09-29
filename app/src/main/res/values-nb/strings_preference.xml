@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE resources [<!ENTITY nbsp "&#160;">]>
-<resources>
+<!DOCTYPE resources [
+<!ENTITY nbsp "&#160;">
+]>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- main settings -->
     <string name="category_settings">Generelle innstillinger</string>
     <string name="fee_title">Valutagebyr</string>
@@ -40,13 +42,10 @@
     <string name="language_nl">Nederlandsk</string>
     <string name="language_pl">Polsk</string>
     <string name="language_pt_BR">Portugisisk (Brasil)</string>
-
     <string name="language_sv">Svensk</string>
     <string name="language_tr">Tyrkisk</string>
     <string name="language_uk">Ukrainsk</string>
     <string name="language_vi">Vietnamesisk</string>
-
-
     <!-- api -->
     <string name="category_api">Valutakurser</string>
     <string name="api_title">Datatilbyder</string>
@@ -56,12 +55,37 @@
     <string name="category_about">Om denne appen</string>
     <string name="disclaimer_title">Ansvarsfraskrivelse</string>
     <string name="disclaimer_summary">Selv om programmet er nøye skrevet og testet, <b>er det ingen garanti for at dataen som vises er riktig</b>. Vekslingskursene tilbys av en tredjepart, og dette programmet kan ikke på noe vis love at dataen er sannferdig eller oppdatert.\nSelv om dataen skulle være riktig kan det fremdeles hende at din bank bruker en annen kurs.\nTil sist. Feil skjer. Aldri stol blindt på noen. Når det er sagt ville jeg ikke sluppet programmet hvis jeg var i tvil om at det fungerte som tiltenkt.</string>
-
-
     <string name="donate_title">Støtt utvikleren</string>
     <string name="donate_summary">Doner via PayPal</string>
     <string name="rate_title">Vurder programmet</string>
     <string name="rate_summary">Hjelp andre å oppdage Currencies. Klikk her for å vurdere programmet på Google Play.</string>
-
-
+    <string name="extendedKeypad_key" translatable="false"></string>
+    <string name="version_key" translatable="false"></string>
+    <string name="language_fa"></string>
+    <string name="language_ru"></string>
+    <string name="key_refreshPeriod" translatable="false"></string>
+    <string name="api_key" translatable="false"></string>
+    <string name="pure_black_key" translatable="false"></string>
+    <string name="language_et"></string>
+    <string name="api_open_exchangerates_id_key" translatable="false"></string>
+    <string name="donate_key" translatable="false"></string>
+    <string name="language_zh_CN"></string>
+    <string name="language_key" translatable="false"></string>
+    <string name="sourcecode_title"></string>
+    <string name="theme_key" translatable="false"></string>
+    <string name="changelog_key" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_message"></string>
+    <string name="language_zh_TW"></string>
+    <string name="category_versioninfo"></string>
+    <string name="version_summary" translatable="false" tools:ignore="PluralsCandidate"></string>
+    <string name="fee_key" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_missing"></string>
+    <string name="rate_key" translatable="false"></string>
+    <string name="previewConversion_key" translatable="false"></string>
+    <string name="sourcecode_key" translatable="false"></string>
+    <string name="key_apiProvider" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_title"></string>
+    <string name="sourcecode_summary"></string>
+    <string name="title_changelog"></string>
+    <string name="language_en_GB"></string>
 </resources>
