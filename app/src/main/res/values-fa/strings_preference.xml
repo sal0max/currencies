@@ -2,7 +2,7 @@
 <!DOCTYPE resources [
 <!ENTITY nbsp "&#160;">
 ]>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- main settings -->
     <string name="category_settings">تنظیمات عمومی</string>
     <string name="fee_title">کارمزد تراکنش های خارجی</string>
@@ -69,4 +69,23 @@
     <string name="rate_summary">اگر مایل هستید، می توانید به دیگران کمک کنید تا ارزها را کشف کنند. برای امتیاز دادن به برنامه در Google Play اینجا را کلیک کنید.</string>
     <string name="category_versioninfo">اطلاعات نسخه</string>
     <string name="title_changelog">تغییرات</string>
+    <string name="extendedKeypad_key" translatable="false"></string>
+    <string name="version_key" translatable="false"></string>
+    <string name="key_refreshPeriod" translatable="false"></string>
+    <string name="api_key" translatable="false"></string>
+    <string name="pure_black_key" translatable="false"></string>
+    <string name="language_et"></string>
+    <string name="api_open_exchangerates_id_key" translatable="false"></string>
+    <string name="donate_key" translatable="false"></string>
+    <string name="language_key" translatable="false"></string>
+    <string name="theme_key" translatable="false"></string>
+    <string name="changelog_key" translatable="false"></string>
+    <string name="language_da"></string>
+    <string name="version_summary" translatable="false" tools:ignore="PluralsCandidate"></string>
+    <string name="fee_key" translatable="false"></string>
+    <string name="rate_key" translatable="false"></string>
+    <string name="previewConversion_key" translatable="false"></string>
+    <string name="sourcecode_key" translatable="false"></string>
+    <string name="key_apiProvider" translatable="false"></string>
+    <string name="language_en_GB"></string>
 </resources>
