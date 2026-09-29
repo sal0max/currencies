@@ -21,5 +21,5 @@
     <string name="menu_refresh">更新匯率</string>
     <string name="menu_timeline">匯率走勢圖</string>
     <string name="tooltip_filter_starred">只顯示最愛的匯率</string>
-    <string name="currency_dropdown_api_hint">有東西不見了嗎？每個資料來源提供的數量不盡相同。請到設定去調整看看！\u00A0\uD83E\uDD17</string>
+    <string name="currency_dropdown_api_hint">有東西不見了嗎？每個資料來源提供的數量不盡相同。請到設定去調整看看！ 🤗</string>
 </resources>
