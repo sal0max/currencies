@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE resources [<!ENTITY nbsp "&#160;">]>
-<resources>
+<!DOCTYPE resources [
+<!ENTITY nbsp "&#160;">
+]>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- main settings -->
     <string name="category_settings">הגדרות כלליות</string>
     <string name="fee_title">עמלת עסקה זרה</string>
@@ -45,7 +47,6 @@
     <string name="language_uk">אוקראינית</string>
     <string name="language_vi">וייטנאמית</string>
     <string name="language_zh_CN">סינית מפושטת</string>
-
     <!-- api -->
     <string name="category_api">שערי חליפין</string>
     <string name="api_title">ספק נתונים</string>
@@ -54,13 +55,37 @@
     <!-- about -->
     <string name="category_about">על היישומון הזה</string>
     <string name="disclaimer_title">כתב ויתור</string>
-
-
-
     <string name="donate_title">תמיכה במתכנת</string>
     <string name="donate_summary">תרומה דרך PayPal</string>
     <string name="rate_title">דירוג היישומון</string>
     <string name="rate_summary">לבחירתך, אפשר לסייע לאחרים להיחשף ליישומון. לחיצה כאן תוביל אותך לדירוג ב־Google Play.</string>
-
-
+    <string name="extendedKeypad_key" translatable="false"></string>
+    <string name="version_key" translatable="false"></string>
+    <string name="language_fa"></string>
+    <string name="key_refreshPeriod" translatable="false"></string>
+    <string name="api_key" translatable="false"></string>
+    <string name="pure_black_key" translatable="false"></string>
+    <string name="language_et"></string>
+    <string name="api_open_exchangerates_id_key" translatable="false"></string>
+    <string name="donate_key" translatable="false"></string>
+    <string name="language_key" translatable="false"></string>
+    <string name="sourcecode_title"></string>
+    <string name="theme_key" translatable="false"></string>
+    <string name="changelog_key" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_message"></string>
+    <string name="disclaimer_summary"></string>
+    <string name="language_da"></string>
+    <string name="language_zh_TW"></string>
+    <string name="category_versioninfo"></string>
+    <string name="version_summary" translatable="false" tools:ignore="PluralsCandidate"></string>
+    <string name="fee_key" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_missing"></string>
+    <string name="rate_key" translatable="false"></string>
+    <string name="previewConversion_key" translatable="false"></string>
+    <string name="sourcecode_key" translatable="false"></string>
+    <string name="key_apiProvider" translatable="false"></string>
+    <string name="api_open_exchangerates_api_key_title"></string>
+    <string name="sourcecode_summary"></string>
+    <string name="title_changelog"></string>
+    <string name="language_en_GB"></string>
 </resources>
