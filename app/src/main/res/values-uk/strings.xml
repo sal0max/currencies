@@ -22,5 +22,5 @@
     <string name="menu_refresh">Оновити курс</string>
     <string name="menu_timeline">Графік зміни курсу</string>
     <string name="tooltip_filter_starred">Показувати лише обрані валюти.</string>
-    <string name="currency_dropdown_api_hint">Чогось не вистачає? Різні постачальники даних пропонують різні валюти. Перейдіть до налаштувань, щоб спробувати іншого!\u00A0\uD83E\uDD17</string>
+    <string name="currency_dropdown_api_hint">Чогось не вистачає? Різні постачальники даних пропонують різні валюти. Перейдіть до налаштувань, щоб спробувати іншого! 🤗</string>
 </resources>
