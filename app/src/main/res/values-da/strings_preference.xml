@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE resources [<!ENTITY nbsp "&#160;">]>
+<!DOCTYPE resources [
+<!ENTITY nbsp "&#160;">
+]>
 <resources>
     <!-- main settings -->
     <string name="category_settings">Generelle indstillinger</string>
     <string name="fee_title">Gebyr for udenlandske transaktioner</string>
-
     <string name="previewConversion_title">Forhåndsvisning af konvertering</string>
     <string name="previewConversion_summary">Vis den nuværende konverteringsrate for hver valuta i valutavælgeren.</string>
     <string name="extendedKeypad_title">Udvidet tastatur</string>
@@ -61,7 +62,6 @@
     <!-- about -->
     <string name="category_about">Om denne app</string>
     <string name="disclaimer_title">Ansvarsfraskrivelse</string>
-
     <string name="sourcecode_title">Kildekode</string>
     <string name="sourcecode_summary">Denne app er open source. Gå til kodedatabasen for at anmelde problemer, finde ud af, hvordan du bidrager, eller bare se på kilderne.</string>
     <string name="donate_title">Støt udvikleren</string>
