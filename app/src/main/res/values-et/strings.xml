@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="desc_toggle_currencies">lülita vääringuid sisse/välja</string>
     <string name="info_date_latest">Valuutakursid &lt;b&gt;%1$s&lt;/b&gt; seisuga teenusest &lt;b&gt;%2$s&lt;/b&gt;</string>
     <string name="info_date_historical">Varasemad valuutakursid &lt;b&gt;%1$s&lt;/b&gt; seisuga teenusest &lt;b&gt;%2$s&lt;/b&gt;</string>
@@ -23,4 +23,8 @@
     <string name="tooltip_filter_starred">Näita vaid lemmikuks märgitud valuutasid.</string>
     <string name="currency_dropdown_api_hint">Midagi on puudu? Erinevad teenusepakkujad näitavad vahetuskursse erinevate valuutade jaoks. Ava seadistused ning vali mõni muu teenusepakkuja! 🤗</string>
     <string name="info_conversion">%1$s %2$s ≈ %3$s %4$s</string>
+    <string name="title_preferences" translatable="false"></string>
+    <string name="menu_historical_rates" translatable="false"></string>
+    <string name="app_name_alt" translatable="false" tools:keep="@string/app_name_alt"></string>
+    <string name="app_name" translatable="false"></string>
 </resources>
