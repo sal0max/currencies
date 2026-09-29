@@ -2,7 +2,7 @@
 <!DOCTYPE resources [
 <!ENTITY nbsp "&#160;">
 ]>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <!-- main settings -->
     <string name="category_settings">সাধারণ পছন্দসমূহ</string>
     <string name="fee_title">বিদেশি লেনদেন ফি</string>
@@ -69,4 +69,23 @@
     <string name="rate_summary">তুমি চাইলে, অন্যদেরকে কারেন্সি অ্যাপটি সম্পর্কে জানতে সহায়তা করতে পারো। গুগল প্লেতে অ্যাপটি পর্যালোচনা জমা দিতে এখানে টিপ দাও।</string>
     <string name="category_versioninfo">সংস্করণ তথ্যা</string>
     <string name="title_changelog">পরিবর্তনসূচি</string>
+    <string name="extendedKeypad_key" translatable="false"></string>
+    <string name="version_key" translatable="false"></string>
+    <string name="key_refreshPeriod" translatable="false"></string>
+    <string name="api_key" translatable="false"></string>
+    <string name="pure_black_key" translatable="false"></string>
+    <string name="language_iw"></string>
+    <string name="language_et"></string>
+    <string name="api_open_exchangerates_id_key" translatable="false"></string>
+    <string name="donate_key" translatable="false"></string>
+    <string name="language_key" translatable="false"></string>
+    <string name="theme_key" translatable="false"></string>
+    <string name="changelog_key" translatable="false"></string>
+    <string name="language_da"></string>
+    <string name="version_summary" translatable="false" tools:ignore="PluralsCandidate"></string>
+    <string name="fee_key" translatable="false"></string>
+    <string name="rate_key" translatable="false"></string>
+    <string name="previewConversion_key" translatable="false"></string>
+    <string name="sourcecode_key" translatable="false"></string>
+    <string name="key_apiProvider" translatable="false"></string>
 </resources>
