@@ -25,4 +25,5 @@
     <string name="api_openExchangeRates_descriptionShort">Близько 160 курсів валют\nДжерело: поєднання кількох надійних постачальників.</string>
     <string name="api_openExchangeRates_descriptionUpdateInterval">Дані оновлюються щогодини.</string>
     <string name="api_openExchangeRates_hint">Щоб використовувати це джерело, ви повинні створити свій особистий ключ API!</string>
+    <string name="api_ferEe_descriptionShort" translatable="false"></string>
 </resources>
