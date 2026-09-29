@@ -18,7 +18,7 @@
     <string name="menu_refresh">Επικαιροποίηση ισοτιμίας</string>
     <string name="menu_timeline">Διάγραμμα ισοτιμίας</string>
     <string name="tooltip_filter_starred">Εμφάνιση μόνο αγαπημένων νομισμάτων.</string>
-    <string name="currency_dropdown_api_hint">Κάτι λείπει; Διαφορετικοί πάροχοι δεδομένων προσφέρουν διαφορετικά νομίσματα. Μεταβείτε στις ρυθμίσεις για να δοκιμάσετε έναν άλλο!\u00A0\uD83E\uDD17</string>
+    <string name="currency_dropdown_api_hint">Κάτι λείπει; Διαφορετικοί πάροχοι δεδομένων προσφέρουν διαφορετικά νομίσματα. Μεταβείτε στις ρυθμίσεις για να δοκιμάσετε έναν άλλο! 🤗</string>
     <string name="error_no_api_key"></string>
     <string name="title_preferences" translatable="false"></string>
     <string name="menu_historical_rates" translatable="false"></string>
