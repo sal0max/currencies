@@ -8,4 +8,22 @@
     <string name="api_frankfurterApp_descriptionUpdateInterval">Данните се обновяват около 16:00 CET всеки работен ден.</string>
     <string name="api_inforEuro_descriptionFull"><a href="https://commission.europa.eu/funding-tenders/procedures-guidelines-tenders/information-contractors-and-beneficiaries/exchange-rate-inforeuro_bg"><b>InforEuro</b></a> предоставя официалния месечен счетоводен курс на еврото на Европейската комисия и обменните курсове, както са установени от счетоводителя на Европейската комисия в съответствие с член 19 от Финансовия регламент.\nКурсът се използва за изчисляване на суми за възстановяване на разходи, пътни или дневни разходи на външни лица, участващи в заседания, срещи и др. по искане на Европейската комисия.\n<b>Περιλαμβάνει περίπου 150 νομίσματα.</b></string>
     <string name="api_inforEuro_descriptionUpdateInterval">Посочените курсове са пазарните курсове за предпоследния ден от предходния месец, както са предоставени от Европейската централна банка или, в зависимост от наличността, от делегациите или други подходящи източници на близка дата.</string>
+    <string name="api_bankRossii_descriptionFull"></string>
+    <string name="api_norgesBank_descriptionUpdateInterval"></string>
+    <string name="api_norgesBank_descriptionShort"></string>
+    <string name="api_bankRossii_descriptionShort"></string>
+    <string name="api_openExchangeRates_descriptionShort"></string>
+    <string name="api_inforEuro_hint"></string>
+    <string name="api_norgesBank_descriptionFull"></string>
+    <string name="api_ferEe_descriptionShort" translatable="false"></string>
+    <string name="api_bankOfCanada_descriptionShort"></string>
+    <string name="api_openExchangeRates_descriptionUpdateInterval"></string>
+    <string name="api_inforEuro_descriptionShort"></string>
+    <string name="api_frankfurterApp_descriptionShort"></string>
+    <string name="api_openExchangeRates_hint"></string>
+    <string name="api_norgesBank_hint"></string>
+    <string name="api_openExchangeRates_descriptionFull"></string>
+    <string name="api_bankOfCanada_descriptionUpdateInterval"></string>
+    <string name="api_bankRossii_descriptionUpdateInterval"></string>
+    <string name="api_bankOfCanada_descriptionFull"></string>
 </resources>
