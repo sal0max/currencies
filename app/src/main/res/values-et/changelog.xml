@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="changelog_1.23.0">
+        <item>Põhivaate all paremal nurgas on nüüd näha hetkel kasutusel olev vahetuskurss.</item>
+        <item>Veaparandus, kus Norra Keskpanaga andmete laadimisel olid kuvatud valed sümbolid .</item>
+        <item>Uus keel: taani keel 🇩🇰</item>
+        <item>Mitmete tõlgete parandused. Suur tänu kõigile vabatahtlikele!</item>
+        <item>Erinevad pisiparandused, mis tagavad rakenduse stabiilsema töö.</item>
+    </string-array>
+
     <string-array name="changelog_1.22.6">
         <item>Parandasime veel Android 15 nutiseadmetes tekkinud küljendusvigu.</item>
         <item>Lisasime uue keele: eesti keel 🇪🇪</item>
@@ -157,6 +165,25 @@
     <string-array name="changelog_1.16.0">
         <item>Uus funktsionaalsus: nüüd saad ajaloolisi vahetuskursse kasutada ka arvutustes.</item>
         <item>Uus keel: indoneesia keel - suur tänu, @liimee! 🇮🇩🏝️</item>
+    </string-array>
+
+    <string-array name="changelog_1.13.0">
+        <item>Jälle uus keel: saad nüüd rakendust kasutada araabia keeles. Suur tänu, Ahmed! 🇦🇪🇧🇭🇩🇯🇩🇿🇪🇬🇪🇭🇪🇷🇮🇱🇮🇶🇯🇴🇰🇲🇰🇼🇱🇧🇱🇾🇲🇦🇲🇷🇴🇲🇶🇦🇸🇦🇸🇩🇸🇴🇸🇸🇸🇾🇹🇩🇹🇳🇾🇪</item>
+        <item>Veel mõnd paremalt vasakule kirjutamise parandused rõhtvaates.</item>
+        <item>Parandasime kokkujooksmise, mis tekkis tühja teenustasu sisestamisel.</item>
+        <item>Andmeteenuse pakkuja on nüüd näha ajajoonel.</item>
+    </string-array>
+
+    <string-array name="changelog_1.12.1">
+        <item>Parandasime kursside uuendamisel tekkinud vea. Vabandust! 🤕</item>
+    </string-array>
+
+    <string-array name="changelog_1.1.1">
+        <item>Pisiparandused (trükivead ja muu sarnane)</item>
+    </string-array>
+
+    <string-array name="changelog_1.1.0">
+        <item>Sõltuvalt sinu krediitkaardi lepingust võib sinu pank võtta kõigilt valuutavahetustehingutelt teenustasu. Nüüd saa selle teenustasu arvutustesse kaasata, et teaksid, kui palju tegelikult maksad. 🙂</item>
     </string-array>
 
     <string-array name="changelog_1.0.1">

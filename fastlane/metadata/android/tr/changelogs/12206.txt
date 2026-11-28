@@ -1,0 +1,4 @@
+- Android 15 aygıtlarda daha fazla düzen sorunu düzeltildi.
+- Yeni desteklenen dil: Estonca 🇪🇪
+- Sayıların daha iyi görüntülenmesi için İngiliz İngilizcesi desteği eklendi.
+- Çeşitli çeviriler iyileştirildi. Tüm gönüllülere teşekkürler!

@@ -5,7 +5,7 @@
         <item>Einen Fehler behoben, durch den Währungssymbole falsch waren, wenn Daten von Norges Bank genutzt wurden.</item>
         <item>Neu unterstützte Sprache: Dänisch 🇩🇰</item>
         <item>Verschiedene verbesserte Übersetzungen. Vielen Dank an alle Helfer!</item>
-        <item>Verschiedene kleine Verbersserungen, damit die App weiter zuverlässig läuft.</item>
+        <item>Verschiedene kleine Verbesserungen, damit die App weiter zuverlässig läuft.</item>
     </string-array>
 
     <string-array name="changelog_1.22.6">

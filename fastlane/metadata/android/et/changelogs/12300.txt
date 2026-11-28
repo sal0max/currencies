@@ -1,0 +1,5 @@
+- Põhivaate all paremal nurgas on nüüd näha hetkel kasutusel olev vahetuskurss.
+- Veaparandus, kus Norra Keskpanaga andmete laadimisel olid kuvatud valed sümbolid .
+- Uus keel: taani keel 🇩🇰
+- Mitmete tõlgete parandused. Suur tänu kõigile vabatahtlikele!
+- Erinevad pisiparandused, mis tagavad rakenduse stabiilsema töö.

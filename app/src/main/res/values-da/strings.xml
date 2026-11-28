@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="desc_toggle_currencies">slå valutaer til/fra</string>
-    <string name="info_date_latest">Valutakurser fra &lt;b>%1$s&lt;/b> af &lt;b>%2$s&lt;/b></string>
-    <string name="info_date_historical">Historiske valutakurser fra &lt;b>%1$s&lt;/b> af &lt;b>%2$s&lt;/b></string>
-    <string name="copied_to_clipboard">Kopieret <b>%s</b> til udklipsholderen</string>
+    <string name="info_date_latest">Valutakurser fra &lt;b&gt;%1$s&lt;/b&gt; af &lt;b&gt;%2$s&lt;/b&gt;</string>
+    <string name="info_date_historical">Historiske valutakurser fra &lt;b&gt;%1$s&lt;/b&gt; af &lt;b&gt;%2$s&lt;/b&gt;</string>
+    <string name="copied_to_clipboard">Kopieret &lt;b&gt;%s&lt;/b&gt; til udklipsholderen</string>
     <string name="historical_rates_dialog_title">Historiske valutakurser</string>
     <string name="historical_rates_dialog_toggle">Brug valutakurserne fra en specifik dato. Deaktiver for altid at bruge den nyeste kurs.</string>
     <string name="error">Fejl: %s</string>

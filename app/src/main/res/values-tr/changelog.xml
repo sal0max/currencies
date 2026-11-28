@@ -1,11 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="changelog_1.23.0">
+        <item>Ana ekranda artık sağ alt köşede güncel döviz kuru gösteriliyor.</item>
+        <item>Norges Bank\'ın verilerini kullanırken para birimi simgelerinin yanlış gösterilmesi sorunu düzeltildi.</item>
+        <item>Yeni desteklenen dil: Danca 🇩🇰</item>
+        <item>Çeşitli çevirilerde iyileştirmeler yapıldı. Tüm gönüllülere teşekkürler!</item>
+        <item>Uygulamanın daha sağlıklı çalışması için çeşitli küçük iyileştirmeler yapıldı.</item>
+    </string-array>
+
+    <string-array name="changelog_1.22.6">
+        <item>Android 15 aygıtlarda daha fazla düzen sorunu düzeltildi.</item>
+        <item>Yeni desteklenen dil: Estonca 🇪🇪</item>
+        <item>Sayıların daha iyi görüntülenmesi için İngiliz İngilizcesi desteği eklendi.</item>
+        <item>Çeşitli çeviriler iyileştirildi. Tüm gönüllülere teşekkürler!</item>
+    </string-array>
+
+    <string-array name="changelog_1.22.5">
+        <item>Android 15 aygıtlarda düzen sorunları düzeltildi.</item>
+        <item>Eski Android sürümlerinde gezinme düğmelerinin gizli kalması sorunu düzeltildi.</item>
+        <item>Küçük tasarım iyileştirmeleri yapıldı.</item>
+    </string-array>
+
     <string-array name="changelog_1.22.4">
         <item>Çeviriler güncellendi.</item>
     </string-array>
 
+    <string-array name="changelog_1.22.3">
+        <item>Çeviriler güncellendi.</item>
+        <item>Kanada Doları artık Kanada Merkez Bankası sağlayıcısıyla da kullanılabilir.</item>
+        <item>Yeni dil: Farsça</item>
+    </string-array>
+
     <string-array name="changelog_1.22.2">
         <item>Çeviriler güncellendi.</item>
+    </string-array>
+
+    <string-array name="changelog_1.22.1">
+        <item>Çeviriler güncellendi.</item>
+        <item>Norges Bank ile geçmiş kurlar düzeltildi.</item>
     </string-array>
 
     <string-array name="changelog_1.22.0">
@@ -156,7 +188,7 @@
     </string-array>
 
     <string-array name="changelog_1.12.1">
-        <item>Kur oranları güncellenirken oluşan çökme sorunu düzeltildi.</item>
+        <item>Kur oranları güncellenirken oluşan çökme sorunu düzeltildi. 🤕</item>
     </string-array>
 
     <string-array name="changelog_1.12.0">
@@ -194,7 +226,7 @@
     </string-array>
 
     <string-array name="changelog_1.9.0">
-        <item>Yeni yerelleştirme: Uygulama artık Yunanca.</item>
+        <item>Yeni yerelleştirme: Uygulama artık Yunanca. 🇬🇷</item>
     </string-array>
 
     <string-array name="changelog_1.8.1">

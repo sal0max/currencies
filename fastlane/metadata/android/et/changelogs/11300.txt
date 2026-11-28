@@ -1,0 +1,4 @@
+- Jälle uus keel: saad nüüd rakendust kasutada araabia keeles. Suur tänu, Ahmed! 🇦🇪🇧🇭🇩🇯🇩🇿🇪🇬🇪🇭🇪🇷🇮🇱🇮🇶🇯🇴🇰🇲🇰🇼🇱🇧🇱🇾🇲🇦🇲🇷🇴🇲🇶🇦🇸🇦🇸🇩🇸🇴🇸🇸🇸🇾🇹🇩🇹🇳🇾🇪
+- Veel mõnd paremalt vasakule kirjutamise parandused rõhtvaates.
+- Parandasime kokkujooksmise, mis tekkis tühja teenustasu sisestamisel.
+- Andmeteenuse pakkuja on nüüd näha ajajoonel.

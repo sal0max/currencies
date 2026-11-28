@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="changelog_1.23.0">
+        <item>Glavni zaslon sada prikazuje trenutni tečaj u donjem desnom kutu.</item>
+        <item>Ispravljen problem s prikazom krivih simbola valuta kod podataka s Norges Bank.</item>
+        <item>Novi podržani jezik: Danski 🇩🇰</item>
+        <item>Razna poboljšanja prijevoda. Hvala svim volonterima!</item>
+        <item>Razna sitna poboljšanja kako bi aplikacija ostala pouzdana.</item>
+    </string-array>
+
     <string-array name="changelog_1.22.6">
         <item>Popravljeni još neki problemi s prijelomom na uređajima s Androidom 15</item>
         <item>Novi podržani jezik: estonski 🇪🇪</item>

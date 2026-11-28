@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="changelog_1.23.0">
+        <item>La pantalla principal ahora muestra el tipo de cambio actual en la esquina inferior derecha.</item>
+        <item>Se ha corregido un problema por el que los símbolos de las divisas eran incorrectos al utilizar datos del Norges Bank.</item>
+        <item>Nuevo idioma compatible: danés 🇩🇰</item>
+        <item>Se han mejorado varias traducciones. ¡Gracias a todos los voluntarios!</item>
+        <item>Se han realizado varias pequeñas mejoras para mantener la fiabilidad de la aplicación.</item>
+    </string-array>
+
     <string-array name="changelog_1.22.6">
         <item>Se corrigieron más problemas de diseño en dispositivos Android 15.</item>
         <item>Nuevo idioma compatible: Estonio 🇪🇪</item>
@@ -57,13 +65,13 @@
     </string-array>
 
     <string-array name="changelog_1.21.0">
-        <item>Eliminar Exchangerate.host, ya que la API fue vendida y ahora es comercial.</item>
-        <item>En su lugar, hay un montón de nuevos proveedores de datos. Nos centraremos más en los proveedores oficiales (también conocidos como Bancos Centrales) e intentaremos añadir aún más en el futuro.</item>
+        <item>Se ha eliminado Exchangerate.host, ya que su API se vendió y ahora es de pago.</item>
+        <item>En su lugar, hay varios proveedores de datos nuevos. Nos centraremos más en los proveedores oficiales (es decir, los bancos centrales) e intentaremos añadir aún más en el futuro.</item>
         <item>Nuevo: Banco central canadiense: Banco de Canadá</item>
         <item>Nuevo: Banco central noruego: Norges Bank</item>
-        <item>Nuevo: Banco central ruso: Bank Rossii</item>
-        <item>Ahora, hay un enlace en la configuración que te lleva directamente al repositorio del código fuente.</item>
-        <item>Mejoras generales, como un mejor tratamiento de los errores y traducciones actualizadas.</item>
+        <item>Nuevo: Banco central ruso: Banco de Rusia</item>
+        <item>Ahora hay un enlace en la configuración que te lleva directamente al repositorio del código fuente.</item>
+        <item>Mejoras generales, como una mejor gestión de errores y traducciones actualizadas.</item>
     </string-array>
 
     <string-array name="changelog_1.20.4">

@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="changelog_1.23.0">
+        <item>Huvuddisplayen visar nu den aktuella konverteringsfrekvensen i det nedre högra hörnet.</item>
+        <item>Åtgärdade ett problem där valutasymbolerna var felaktiga när data från Norges Bank användes.</item>
+        <item>Nytt språk som stöds: danska 🇩🇰</item>
+        <item>Diverse förbättrade översättningar. Tack till alla volontärer!</item>
+        <item>Diverse små förbättringar för att hålla appen tillförlitlig.</item>
+    </string-array>
+
+    <string-array name="changelog_1.22.6">
+        <item>Åtgärdade fler layoutproblem på Android 15-enheter.</item>
+        <item>Nytt språk som stöds: estniska 🇪🇪</item>
+        <item>Lade till stöd för brittisk engelska för förbättrad visning av siffror.</item>
+        <item>Diverse förbättrade översättningar. Tack till alla volontärer!</item>
+    </string-array>
+
     <string-array name="changelog_1.22.5">
         <item>Åtgärdade layout-problem på enheter med Android 15.</item>
         <item>Åtgärdade ett problem där navigationsknapparna var dolda på äldre Android-versioner.</item>

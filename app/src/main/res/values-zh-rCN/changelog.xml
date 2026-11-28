@@ -1,19 +1,99 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="changelog_1.23.0">
+        <item>主界面右下角现在会显示当前汇率。</item>
+        <item>修复了使用挪威银行数据时货币符号显示错误的问题。</item>
+        <item>新增支持语言：丹麦语🇩🇰</item>
+        <item>多项翻译改进。感谢所有志愿者！</item>
+        <item>多项小改进，以确保应用稳定可靠。</item>
+    </string-array>
+
+    <string-array name="changelog_1.22.6">
+        <item>修复了 Android 15 设备上的更多布局问题。</item>
+        <item>新增支持语言：爱沙尼亚语🇪🇪</item>
+        <item>添加了对英式英语的支持，以改善数字的显示效果。</item>
+        <item>改进了多项翻译。感谢所有志愿者！</item>
+    </string-array>
+
+    <string-array name="changelog_1.22.5">
+        <item>修复了 Android 15 设备上的布局问题。</item>
+        <item>修复了旧版 Android 设备上导航按钮隐藏的问题。</item>
+        <item>进行了一些设计上的小改进。</item>
+    </string-array>
+
     <string-array name="changelog_1.22.4">
         <item>更新了新的翻译。</item>
+    </string-array>
+
+    <string-array name="changelog_1.22.3">
+        <item>已更新翻译。</item>
+        <item>加拿大元现已可通过加拿大银行提供。</item>
+        <item>新增语言：波斯语</item>
     </string-array>
 
     <string-array name="changelog_1.22.2">
         <item>更新了新的翻译。</item>
     </string-array>
 
+    <string-array name="changelog_1.22.1">
+        <item>更新了译文。</item>
+        <item>与挪威银行核实了历史汇率。</item>
+    </string-array>
+
+    <string-array name="changelog_1.22.0">
+        <item>新增 API：OpenExchangerates</item>
+        <item>移除 API：Fer.ee - 已不再稳定运行</item>
+        <item>更新翻译</item>
+        <item>改进用户界面</item>
+        <item>底层多项改进</item>
+    </string-array>
+
+    <string-array name="changelog_1.21.3">
+        <item>修复：返回键无法关闭应用的问题。</item>
+        <item>更新了翻译。</item>
+        <item>整体性能提升。</item>
+    </string-array>
+
+    <string-array name="changelog_1.21.2">
+        <item>新增可选语言：世界语！</item>
+        <item>支持硬件键盘输入。</item>
+        <item>更新了翻译。</item>
+    </string-array>
+
     <string-array name="changelog_1.21.1">
         <item>更新了新的翻译。</item>
     </string-array>
 
+    <string-array name="changelog_1.21.0">
+        <item>移除 Exchangerate.host，因为其 API 已出售并投入商业运营。</item>
+        <item>取而代之的是一系列新的数据提供商。我们将更加专注于官方提供商（即中央银行），并计划在未来添加更多提供商。</item>
+        <item>新增：加拿大中央银行：加拿大银行</item>
+        <item>新增：挪威中央银行：挪威银行</item>
+        <item>新增：俄罗斯中央银行：俄罗斯银行</item>
+        <item>现在，设置中新增了一个链接，可直接访问源代码仓库。</item>
+        <item>整体改进，例如改进了错误处理和更新了翻译。</item>
+    </string-array>
+
+    <string-array name="changelog_1.20.4">
+        <item>修正时间线图表视图中百分比差异的错误值。</item>
+    </string-array>
+
     <string-array name="changelog_1.20.3">
         <item>更新了新的翻译。</item>
+    </string-array>
+
+    <string-array name="changelog_1.20.2">
+        <item>修复了 InforEuro API 中错误的时间线数据。</item>
+        <item>更新了翻译。</item>
+    </string-array>
+
+    <string-array name="changelog_1.20.1">
+        <item>更新翻译。</item>
+    </string-array>
+
+    <string-array name="changelog_1.20.0">
+        <item>新增 API：InforEuro 提供欧盟委员会官方发布的欧元月度会计汇率以及超过 150 种相应的换算汇率。</item>
+        <item>修复了部分折叠设备上的布局问题。</item>
     </string-array>
 
     <string-array name="changelog_1.19.0">

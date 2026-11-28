@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="desc_toggle_currencies">دگرش ارز‌ها</string>
-    <string name="info_date_latest">نرخ‌ها تا &lt;b>%1$s&lt;/b> از &lt;b>%2$s&lt;/b></string>
-    <string name="info_date_historical">نرخ‌های گذشته‌ی &lt;b>%1$s&lt;/b> از &lt;b>%2$s&lt;/b></string>
-    <string name="copied_to_clipboard">رونوشت &lt;b>%s&lt;/b> به کلیپ‌بورد</string>
+    <string name="info_date_latest">نرخ‌ها تا &lt;b&gt;%1$s&lt;/b&gt; از &lt;b&gt;%2$s&lt;/b&gt;</string>
+    <string name="info_date_historical">نرخ‌های گذشته‌ی &lt;b&gt;%1$s&lt;/b&gt; از &lt;b&gt;%2$s&lt;/b&gt;</string>
+    <string name="copied_to_clipboard">رونوشت &lt;b&gt;%s&lt;/b&gt; به کلیپ‌بورد</string>
     <string name="historical_rates_dialog_title">نزخ‌های گذشته</string>
     <string name="historical_rates_dialog_toggle">ار نرخ‌های تاریخ مشخصی بهره بگیرید. اگر می‌خواهید همیشه تازه ترین نرخ‌ها را بگیرید، این گزینه را خاموش کنید.</string>
     <string name="error">ایرنگ: %s</string>
@@ -21,5 +21,5 @@
     <string name="menu_refresh">همار نوسازی</string>
     <string name="menu_timeline">نمودار نرخ دادوستد</string>
     <string name="tooltip_filter_starred">تنها ارز های ستاره‌دار را نمایش دهید.</string>
-    <string name="currency_dropdown_api_hint">نمی توانید ارز دلخواه خود را پیدا کنید؟ فراهم‌گران متفاوت ارز‌های متفاوت ارائه می‌کنند. به پیکربندی‌ها بروید و یکی دیگر را بیازمایید! \u00A0\uD83E\uDD17</string>
+    <string name="currency_dropdown_api_hint">نمی توانید ارز دلخواه خود را پیدا کنید؟ فراهم‌گران متفاوت ارز‌های متفاوت ارائه می‌کنند. به پیکربندی‌ها بروید و یکی دیگر را بیازمایید!  🤗</string>
 </resources>
