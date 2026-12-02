@@ -41,9 +41,8 @@ class NationalBankKazakhstanRatesXmlParser {
                 XmlPullParser.END_TAG -> {
                     if (parser.name == "item") {
                         if (currency != null && quantity != null && value != null) {
-                            NationalBankKazakhstanRateConverter.normalize(quantity, value)?.let {
-                                rates.add(Rate(currency, it))
-                            }
+                            // quoted value is per `quantity` units, normalize to one unit
+                            if (value != 0f) rates.add(Rate(currency, quantity / value))
                         }
                         currency = null
                         quantity = null
